@@ -1,0 +1,17 @@
+
+package com.example;
+
+import org.apache.commons.lang3.StringUtils;
+
+public class App {
+    public static void main(String[] args) {
+
+        String name = "java maven project";
+
+        String result = StringUtils.capitalize(name);
+
+        System.out.println("Welcome to DevOps Practical Exam");
+        System.out.println("Original Text: " + name);
+        System.out.println("Modified Text: " + result);
+    }
+}
